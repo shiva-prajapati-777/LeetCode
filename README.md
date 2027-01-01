@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/shiva-prajapati-777/LeetCode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/shiva-prajapati-777/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/shiva-prajapati-777/LeetCode/tree/master/0278-first-bad-version) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shiva-prajapati-777/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bit Manipulation
 |  |
@@ -213,4 +214,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shiva-prajapati-777/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shiva-prajapati-777/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
